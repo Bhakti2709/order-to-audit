@@ -1,9 +1,8 @@
 # Order-to-Audit: small food factory prototype
 
-Run: `python3 app.py` then open http://localhost:8000 (Python 3.9+, no installs; data in `factory.db`, seeded with the Section 5 data on first start).
-Tests: `python3 test_benchmark.py` replays the full benchmark and asserts every number below.
-Docker: `docker run --rm -p 8000:8000 -v "$PWD":/a -w /a python:3.12-slim python app.py`
-
+**Live demo:** https://order-to-audit-72dc.onrender.com/
+Test logins (password `pass123`): `sales_a` / `sales_b` (salesman), `admin`, `prod` (production), `acct` (accountant), `owner`.
+Note: the free host sleeps when idle, so the first load can take about a minute.
 Logins (password `pass123`): `sales_a`, `sales_b` (salesman), `admin`, `prod` (production), `acct` (accountant), `owner`.
 
 ## Stack and why
