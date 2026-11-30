@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/cover.png" width="100%" alt="Order-to-Audit: orders, stock, costing, GST invoices and an audit log for a small food factory"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <a href="https://order-to-audit-72dc.onrender.com/"><img src="https://img.shields.io/badge/Live_demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Live demo"></a></p>
+
 # Order-to-Audit: small food factory prototype
 
 **Live demo:** https://order-to-audit-72dc.onrender.com/
