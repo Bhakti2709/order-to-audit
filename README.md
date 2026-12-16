@@ -2,9 +2,9 @@
 
 <img src="docs/screenshots/dashboard.png" width="100%" alt="Order-to-Audit owner dashboard: orders today, awaiting approval, outstanding dues, cost per packet, variance alerts and stock levels">
 
-<img src="https://img.shields.io/badge/Python-stdlib_only-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQLite-transactions-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/money-Decimal,_never_float-0f766e?style=for-the-badge" alt="Decimal"> <a href="https://order-to-audit-72dc.onrender.com/"><img src="https://img.shields.io/badge/Live_demo-Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="Live demo"></a>
+<img src="https://img.shields.io/badge/Python-stdlib_only-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQLite-transactions-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/money-Decimal,_never_float-0f766e?style=for-the-badge" alt="Decimal">
 
-**[Live demo](https://order-to-audit-72dc.onrender.com/)** · **[Run it locally](#run-it-locally)** · **[Design](#design-note)** · **[Benchmark](#benchmark-results-all-pass-in-test)** · **[Known gaps](#known-gaps--assumptions)**
+**[Run it locally](#run-it-locally)** · **[Design](#design-note)** · **[Benchmark](#benchmark-results-all-pass-in-test)** · **[Known gaps](#known-gaps--assumptions)**
 
 </div>
 
@@ -38,7 +38,7 @@ python app.py            # opens http://localhost:8000
 python test_benchmark.py # replays the benchmark and checks every number
 ```
 
-**Live demo:** https://order-to-audit-72dc.onrender.com/ (the free host sleeps when idle, so the first load can take about a minute).
+Run locally in one command (`python app.py`, stdlib Python + SQLite) or via `Dockerfile`.
 Test logins (password `pass123`): `sales_a`, `sales_b` (salesman), `admin`, `prod` (production), `acct` (accountant), `owner`.
 
 ## Stack and why
